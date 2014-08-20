@@ -1,0 +1,1 @@
+The entire communication between PC/Mac and GCodeAFMotorV2 goes over Serial ... more to come later
