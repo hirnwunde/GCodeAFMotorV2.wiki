@@ -16,11 +16,11 @@ You will need an [Adafruit Motor/Stepper/Servo Shield for Arduino v2 Kit](https:
 Solder your Shield  
 Stack it on your Arduino  
 Upload GCodeAFMotorV2  
-For fine tuning please see [Settings](../Settings)
+For fine tuning please see [Settings](Settings)
 
 ### Communication between [PC|Mac] and GCodeAFMotorV2
 
 All communications happens over Serial.
 You can send commands to GCodeAFMotorV2 with any Terminal-Software you want.  
 On Windows (and maybe Linux with wine) you can also use my Software [hwCNC](https://github.com/hirnwunde/hwCNC).  
-For detailed description waht can be sended to and what sended from GCodeAFMotorV2 please see [Communication](../Communication)
+For detailed description waht can be sended to and what sended from GCodeAFMotorV2 please see [Communication](Communication)
