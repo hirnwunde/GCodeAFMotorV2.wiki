@@ -30,22 +30,4 @@ Now you can connect to Arduino's virtual Com-Port and will be welcomed by GCodeA
   
 And here you will see all commands available to you.  
   
-G00 & G01 are the same.  
-To move your pencil/laser/cutter to a given position you only have to send:  
-> G1 X20.30 Y2.65 F200;  
-
-respectively  
-
-> G0 X20.30 Y2.65 F200;  
-
-You don't have to specify the Feedrate every time.  
-When you dont give a feedrate with a command GCodeAFMotorV2 will use the last defined feedrate or if never was a feedrate was sended the default feedrate defined in the setup()-routine of the Main-Sketch.  
-
-To move like a square: 
-> G1 X10 Y0 F300;  
-G1 X10 Y10;  
-G1 X0 Y10;  
-G1 X0 Y0;  
-
-...  
-to be continued
+For a list what commands you can send and the meaning of commands see [Supported Commands](Supported Commands)
