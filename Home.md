@@ -4,3 +4,4 @@ Welcome to the GCodeAFMotorV2 wiki!
 [Settings](Settings)  
 [Communication](Communication)  
 [Calibration](Calibration)  
+[Supported Commands](SupportedCommands)
