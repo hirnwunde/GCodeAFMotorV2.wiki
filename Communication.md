@@ -6,9 +6,9 @@ You can use every program that can handle serial communication.
 For quick testing i had used the build-in "Serial monitor" of the Arduino-IDE.  
 When i had more to do i had used PuttY.  
 Whatever program you will use you have to setup the connection correct.  
-Here are the required settigs:  
+Here are the required settings:  
 * Baudrate:   57600
-* Paraty:     none
+* Parity:     none
 * StopBits:   One
 * Databits:   8
 * Buffersize: 64
